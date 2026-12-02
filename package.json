@@ -1,0 +1,32 @@
+{
+  "name": "wiiwave-store-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "node tests/shop.mjs && node tests/slips.mjs && node tests/slip-ocr.mjs && node tests/slip-qr.mjs && node tests/admin-cancel.mjs && node tests/order-export.mjs",
+    "demo": "node scripts/demo.mjs",
+    "backup": "node --env-file-if-exists=.env.local scripts/backup.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/tha": "^1.0.0",
+    "exceljs": "^4.4.0",
+    "jsqr": "^1.4.0",
+    "next": "16.4.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "sharp": "0.35.6",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

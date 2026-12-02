@@ -1,0 +1,1 @@
+export default {poweredByHeader:false,serverExternalPackages:['exceljs','tesseract.js','sharp','@tesseract.js-data/eng','@tesseract.js-data/tha'],allowedDevOrigins:['127.0.0.1','localhost'],async headers(){return [{source:'/:path*',headers:[{key:'X-Content-Type-Options',value:'nosniff'},{key:'Referrer-Policy',value:'same-origin'},{key:'X-Frame-Options',value:'SAMEORIGIN'}]}]}}
